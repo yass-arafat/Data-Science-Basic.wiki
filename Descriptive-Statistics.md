@@ -3,7 +3,7 @@ We can classify data in two type
 - **Types of data**
 - **Measurement Levels**
 
-### Types of Data
+## Types of Data
 - **Categorical data**
 - **Numerical data**
 
@@ -15,3 +15,5 @@ We can classify data in two type
 ### Numerical Data
 - **Discrete data** : No. of children, No of money do you have, what's your IELTS score etc.
 - **Continuous data**: It's a bit complex. Your **weight** can be a continuous data if you think deeply. The machine you are measuring might show your weight discretely(like 55kg) but think!! if you loose some fraction of your weight the numbers could be infinite(hard to determine). it could be 49.123452132.... kg which is a continuous data. some more examples could be **HEIGHT, AREA, DISTANCE...**
+
+## Measurement Levels
