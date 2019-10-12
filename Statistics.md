@@ -11,6 +11,8 @@
 - The number we've obtained for using sample is called **statistics**
 - Less time and resource consuming and less costly
 
+![population vs sample](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/sample-and-population.jpg)
+
 Sample has two defining characteristics:
 1. Randomness
 2. Representativeness
