@@ -3,6 +3,8 @@ We can classify data in two type
 - **Types of data**
 - **Measurement Levels**
 
+![Data Classification](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/Classification%20of%20Data.png)
+
 ## Types of Data
 - **Categorical data**
 - **Numerical data**
