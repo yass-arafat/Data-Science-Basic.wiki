@@ -8,3 +8,5 @@
 ### Sample :
 - A sample is the **subset of the population** and denoted with the little n
 - The number we've obtained for using sample is called **statistics**
+
+[Population vs Sample](files/PopulationVsSample.png "Population vs Sample PNG")
