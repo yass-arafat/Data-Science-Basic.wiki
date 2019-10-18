@@ -5,13 +5,18 @@
 ### Frequency Distribution Table:
 - If we want to know data frequency from our given datasets, we have to create frequency distribution table.
 
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/Frequency%20Distribution%20bar%20chart.png)
+
 ### Bar Chart:
 - Here you can put the frequency in y-axis and category to x-axis
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/bar-chart.png)
 
 ### Pie Chart:
 - In this case we need to calculate Relative Frequency to plot pie chart
 - Relative frequency is the percentage of total frequency for each category
 - **Market share** is an real example of pie chart. Every **Market share** is shown in pie chart
+
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/market-share.png)
 
 ### Pareto Diagram
 - A Special Type of Bar chart where category's are shown in **descending order** of frequency
@@ -19,6 +24,7 @@
 - **Cumulative frequency is the sum of relative frequency**
 - we can easily compare the data between categories and also frequencies and gets an assumption of their market share.
 
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/pareto-diagram.png)
 
 ### Pareto Principle(also known 80-20 rule):
 > **"80% of the effects comes from 20% of the causes"**
