@@ -7,4 +7,11 @@
 - now we should make a table with frequency column and also relative frequency. 
 > **relative frequency = frequency / total frequency**
 
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/numerical-variables.png)
+
 ## Histogram
+- The most common graph is used to represent numerical data is HISTOGRAM
+- It might look like bar-chart but it states different kind of information though. In histogram, horizontal axis are numerical(interval value) where in bar chart it is categorical value. 
+- Sometimes, it is useful to plot histogram with relative frequency(meaning percentage) rather than absolute frequency.
+
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/histogram.png)
