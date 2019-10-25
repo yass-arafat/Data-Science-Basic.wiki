@@ -16,7 +16,7 @@
 - It is used when there is Two Numerical variables
 - A scatter plot, also known as a scatter graph or a scatter chart, is a two-dimensional data visualization that uses dots to represent the values obtained for two different variables - one plotted along the x-axis and the other plotted along the y-axis.
 - When interpreting a scatter plot statistician is not expected to look into a single data point rather than he will be more expecting how the whole data is interpreted. 
-- **the points whose are far away from common points are known as OUTLIER in scatter plots**
+- the points whose are far away from common points are known as **OUTLIER in scatter plots**
 
 
 ![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/scatter-plots.png)
