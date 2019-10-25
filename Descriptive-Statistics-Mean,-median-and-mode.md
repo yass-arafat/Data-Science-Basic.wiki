@@ -1,3 +1,5 @@
+# Measures of Central Tendency
+
 ### Mean
 - Simple average
 - denoted by μ for population and x-bar for sample
