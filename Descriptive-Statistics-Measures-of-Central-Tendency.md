@@ -1,4 +1,4 @@
-# Measures of Central Tendency
+#  Mean, median and mode
 
 ### Mean
 - Simple average
