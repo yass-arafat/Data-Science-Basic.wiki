@@ -11,6 +11,8 @@ Mean  = (x1 + x2 + x3 + .... + xn)/N
 
 > In this below pictures, here are the prices of pizza and 11 different locations in New York City and 10 different locations in LA. If we calculate the **means of the two data sets** using the formula for the mean. In NYC we get 11 whereas for L.A. just 5.5 on average pizza in New York can be twice as expensive as in L.A. **The problem is that in our sample we have included one posh place in New York where they charge 6 for pizza.** And this **doubled the mean** what we should take away from this example is that the mean is not enough to make definite conclusions.
 
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/Mean-example.png)
+
 ### SO, how we can solve this problem?
 
 ### Median
@@ -21,6 +23,8 @@ Mean  = (x1 + x2 + x3 + .... + xn)/N
 
 So, if we take the median of NYC, it is at the sixth position or 6 dollars much closer to the observed prices than the mean of 11 dollars and for LA, the median is that position 5.5. In cases like this the median is the simple average of the numbers at positions 5 and 6. Therefore at the median of L.A. prices is $5.5. Here now, we have understood that
 > **The median is not affected by extreme prices which is good when we have posh New York restaurants**
+
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/median.png)
 
 ### MODE
 - Mode is the value that appears in the Data sets **OFTEN**.
