@@ -2,7 +2,11 @@
 - In probability theory and statistics, skewness is a measure of the asymmetry of the probability distribution of a real-valued random variable about its mean. The skewness value can be positive or negative, or undefined.
 - For a sample of n values, a natural method of moments estimator of the population skewness is:
 
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/skewness-formula.svg)
+
 -  Skewness indicates whether the observations in a dataset are concentrated on one side.
+
+![](https://github.com/yass-arafat/Data-Science-Basic/blob/master/images/skewness-description.png)
 
 ### Positive Skew
 - In above image, The first dataset has a mean of 2.79 and a median of 2. Hence the mean is bigger than the median. This is Positive Skew or Right skew as we can clearly say that **data points are concentrated on the LEFT side**.
